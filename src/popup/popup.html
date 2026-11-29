@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>En-Vi Lingua</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup-app">
+    <header class="header">
+      <div class="brand">
+        <img src="../../icons/icon32.png" alt="Logo" class="logo" />
+        <div>
+          <div class="title">En-Vi Lingua</div>
+          <div class="subtitle">Dịch &amp; Học từ vựng giãn cách</div>
+        </div>
+      </div>
+      <div class="header-stats">
+        <span class="stat-pill" id="streak-pill" title="Chuỗi ngày học">🔥 0</span>
+        <span class="stat-pill due" id="due-pill" title="Từ cần ôn hôm nay">⏰ 0</span>
+      </div>
+    </header>
+
+    <section class="translator-box">
+      <div class="dir-row">
+        <div class="dir-tabs" id="dir-tabs">
+          <button type="button" class="dir-btn active" data-dir="auto">Tự động</button>
+          <button type="button" class="dir-btn" data-dir="en-vi">Anh → Việt</button>
+          <button type="button" class="dir-btn" data-dir="vi-en">Việt → Anh</button>
+        </div>
+        <button type="button" class="clear-btn" id="clear-btn" title="Xoá nội dung">Xoá</button>
+      </div>
+
+      <textarea
+        id="input-text"
+        class="input-text"
+        rows="3"
+        placeholder="Nhập từ, cụm từ hoặc cả câu tiếng Anh / Việt… (Enter để dịch)"
+      ></textarea>
+
+      <div class="action-row">
+        <span class="hint">Shift+Enter xuống dòng</span>
+        <button type="button" id="translate-btn" class="btn-primary">Dịch ngay</button>
+      </div>
+    </section>
+
+    <section id="result-box" class="result-box hidden"></section>
+
+    <nav class="studio-nav">
+      <div class="studio-label">Phòng Học Tập</div>
+      <div class="studio-grid">
+        <button type="button" class="mode-btn" data-hash="flashcard">
+          <span class="mode-icon">🗂️</span>
+          <span>Flashcard</span>
+        </button>
+        <button type="button" class="mode-btn" data-hash="match">
+          <span class="mode-icon">🧩</span>
+          <span>Match Word</span>
+        </button>
+        <button type="button" class="mode-btn" data-hash="test">
+          <span class="mode-icon">📝</span>
+          <span>Test</span>
+        </button>
+        <button type="button" class="mode-btn" data-hash="vocab">
+          <span class="mode-icon">📚</span>
+          <span>Sổ từ vựng</span>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

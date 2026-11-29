@@ -1,0 +1,10 @@
+{
+  "name": "en-vi-lingua-extension",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Chrome/Edge MV3 extension for En<->Vi translation and spaced-repetition English learning.",
+  "scripts": {
+    "test": "node --test tests/run-tests.mjs"
+  }
+}

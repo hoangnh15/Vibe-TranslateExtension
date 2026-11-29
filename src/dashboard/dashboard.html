@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>En-Vi Lingua — Phòng Học Tiếng Anh</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <img src="../../icons/icon48.png" alt="Logo" class="brand-logo" />
+        <div>
+          <div class="brand-title">En-Vi Lingua</div>
+          <div class="brand-sub">Learning Studio</div>
+        </div>
+      </div>
+
+      <nav class="nav-list">
+        <button class="nav-item active" data-tab="overview">
+          <span class="nav-icon">📊</span>
+          <span>Tổng quan</span>
+        </button>
+        <button class="nav-item" data-tab="flashcard">
+          <span class="nav-icon">🗂️</span>
+          <span>Flashcard (SM-2)</span>
+          <span class="nav-badge" id="nav-due-badge">0</span>
+        </button>
+        <button class="nav-item" data-tab="match">
+          <span class="nav-icon">🧩</span>
+          <span>Match Word</span>
+        </button>
+        <button class="nav-item" data-tab="test">
+          <span class="nav-icon">📝</span>
+          <span>Test &amp; Kiểm tra</span>
+        </button>
+        <button class="nav-item" data-tab="vocab">
+          <span class="nav-icon">📚</span>
+          <span>Bộ từ &amp; Sổ tay</span>
+        </button>
+        <button class="nav-item" data-tab="settings">
+          <span class="nav-icon">⚙️</span>
+          <span>Cài đặt</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="streak-box">
+          <div>🔥 Chuỗi học: <strong id="sidebar-streak">0</strong> ngày</div>
+          <div class="goal-text" id="sidebar-goal">Hôm nay: 0 / 20 từ</div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <!-- TAB: OVERVIEW -->
+      <section id="tab-overview" class="tab-panel active"></section>
+
+      <!-- TAB: FLASHCARD -->
+      <section id="tab-flashcard" class="tab-panel"></section>
+
+      <!-- TAB: MATCH WORD -->
+      <section id="tab-match" class="tab-panel"></section>
+
+      <!-- TAB: TEST -->
+      <section id="tab-test" class="tab-panel"></section>
+
+      <!-- TAB: VOCABULARY & DECKS -->
+      <section id="tab-vocab" class="tab-panel"></section>
+
+      <!-- TAB: SETTINGS -->
+      <section id="tab-settings" class="tab-panel"></section>
+    </main>
+  </div>
+
+  <!-- MODAL CONTAINER -->
+  <div id="modal-backdrop" class="modal-backdrop hidden">
+    <div id="modal-dialog" class="modal-dialog"></div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <script type="module" src="dashboard.js"></script>
+</body>
+</html>
